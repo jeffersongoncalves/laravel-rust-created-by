@@ -2,6 +2,10 @@
 
 # Laravel Rust Created By
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-created-by?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-created-by/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-created-by/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-created-by/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-created-by?style=flat-square)](LICENSE.md)
+
 Tracks which user created, updated, deleted or restored a model in [Laravel for Rust](https://laravel.com/rust).
 
 Rust port of [jeffersongoncalves/laravel-created-by](https://github.com/jeffersongoncalves/laravel-created-by).
