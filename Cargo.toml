@@ -1,6 +1,6 @@
 [package]
 name = "laravel-rust-created-by"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
 description = "Track which user created, updated, deleted or restored a model in Laravel for Rust"
@@ -9,11 +9,11 @@ repository = "https://github.com/jeffersongoncalves/laravel-rust-created-by"
 keywords = ["laravel", "audit", "created-by", "blameable"]
 
 [dependencies]
-laravel-rust = { version = "0.1.4", default-features = false, features = ["database"] }
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
 serde = "1"
 serde_json = "1"
 tokio = { version = "1", features = ["macros"] }
 
 [dev-dependencies]
-laravel-rust = { version = "0.1.4", default-features = false, features = ["database-sqlite"] }
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
