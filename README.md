@@ -23,7 +23,7 @@ A package can't add hooks to your models, so the work is split:
 
 ```toml
 [dependencies]
-laravel-rust-created-by = "0.2"
+jeffersongoncalves-laravel-rust-created-by = "0.2"
 ```
 
 ```rust
